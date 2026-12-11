@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Nugget Files
+GenericName=File Manager
+Comment=Browse files, folders and trash
+Exec=nugget-files
+Icon=org.greennugget.Files
+Terminal=false
+StartupWMClass=org.greennugget.Files
+Categories=Utility;FileManager;FileTools;
+Keywords=files;folders;directory;browser;
+MimeType=inode/directory;
